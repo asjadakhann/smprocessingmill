@@ -10,7 +10,7 @@ export const company = {
   email: "info.smprocessingmills@gmail.com",
   city: "Faisalabad, Pakistan",
   address:
-    "Punjab Industrial Estate, Nalka Kohala, Sargodha Road, Punjab Small Industries Corporation, Faisalabad, 38000, Pakistan.",
+    "Factory Area, Faisalabad, Pakistan.",
 };
 
 export type NavItem = {

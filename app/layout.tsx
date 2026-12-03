@@ -16,7 +16,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "SM Processing Mills | Weaving Trust, One Thread at a Time",
   description:
-    "SM Processing Mills, Faisalabad: quality woven fabric manufacturing with in-house weaving, processing and stitching since 2005.",
+    "SM Processing Mills, Faisalabad: quality woven fabric manufacturing with in-house weaving, processing and stitching since 2010.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

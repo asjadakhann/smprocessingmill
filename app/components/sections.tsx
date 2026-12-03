@@ -85,7 +85,7 @@ export function Hero() {
 
       <div className="wrap flex min-h-[calc(100svh-70px)] max-h-[860px] flex-col justify-center py-24">
         <p className="hero-rise eyebrow text-white/90!" style={d(150)}>
-          Established 2005 | Textile Manufacturing
+          Established 2010 | Textile Manufacturing
         </p>
         <h1 className="heading mt-6 max-w-[760px] text-[44px] text-white! sm:text-[64px] lg:text-[72px]">
           <span className="block overflow-hidden pb-[0.06em]">
@@ -105,7 +105,7 @@ export function Hero() {
         >
           Quality woven fabrics, dependable manufacturing, and lasting business relationships. SM
           Processing Mills brings together in-house production expertise and a commitment to
-          consistency since 2005.
+          consistency since 2010.
         </p>
         <div className="hero-rise mt-9 flex flex-wrap gap-4" style={d(760)}>
           <a
@@ -145,11 +145,11 @@ const highlights = [
     n: "01",
     tag: "Established",
     title: (
-      <span data-count="2005" data-count-from="1980">
-        2005
+      <span data-count="2010" data-count-from="1980">
+        2010
       </span>
     ),
-    text: "Over two decades of loom-based manufacturing continuity",
+    text: "Over 15 years of loom-based manufacturing continuity",
     Icon: Award,
   },
   {
@@ -350,7 +350,7 @@ export function About() {
             style={delay(700)}
             className="absolute -bottom-3 left-4 rounded-md bg-navy px-5 py-3 text-[12px] font-bold uppercase tracking-[0.14em] text-white shadow-lg sm:bottom-2"
           >
-            Proudly Serving Since 2005
+            Proudly Serving Since 2010
           </span>
         </div>
 
@@ -368,7 +368,7 @@ export function About() {
             style={delay(170)}
             className="mt-6 text-[17px] leading-relaxed text-ink/90"
           >
-            SM Processing Mills is a loom manufacturer producing quality fabric in-house since 2005.
+            SM Processing Mills is a loom manufacturer producing quality fabric in-house since 2010.
             We control every stage of production, ensuring consistent quality, fair pricing and
             on-time delivery for local and international buyers.
           </p>
@@ -651,7 +651,7 @@ export function CeoMessage() {
         >
           <Quote size={40} className="text-ink" />
           <blockquote className="mt-6 font-display text-[19px] font-medium leading-[1.65] text-ink sm:text-[22px]">
-            “SM Processing Mills was founded in 2005 to deliver fabric our customers can trust. Our
+            “SM Processing Mills was founded in 2010 to deliver fabric our customers can trust. Our
             mission is to grow responsibly, supporting our people and community while respecting the
             environment. Quality and timely delivery are the backbone of everything we do. We
             anticipate our customers&apos; needs and deliver fabrics that help their businesses
@@ -676,7 +676,7 @@ export function CeoMessage() {
 
 const reasons = [
   {
-    title: "Experience Since 2005",
+    title: "Experience Since 2010",
     text: "Built on years of experience in loom-based textile manufacturing.",
     Icon: History,
   },
@@ -818,7 +818,7 @@ export function Contact() {
             className="mt-9 rounded-xl border border-line bg-mist p-7"
           >
             <p className="heading text-[18px] tracking-[-0.01em]">SM Processing Mills</p>
-            <p className="mt-1 text-[12.5px]">Established 2005 · Faisalabad, Pakistan</p>
+            <p className="mt-1 text-[12.5px]">Established 2010 · Faisalabad, Pakistan</p>
             <ul className="mt-6 space-y-5">
               {rows.map(({ Icon, label, value, href, green }) => (
                 <li key={label} className="group flex gap-4">
@@ -886,7 +886,7 @@ export function Footer() {
           </a>
           <p className="mt-6 max-w-[260px] text-[14.5px] leading-relaxed">
             Quality woven fabric manufacturing with a commitment to consistency, innovation and
-            timely delivery since 2005.
+            timely delivery since 2010.
           </p>
         </div>
 
